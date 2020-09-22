@@ -38,9 +38,7 @@ Drivers::remote.read();
 
 - Release build: takes 5 microseconds to execute with no hardware connected.
 
-## Profiling the updated drivers architecture
-
-See MR !147.
+## Profiling the updated drivers architecture per 7/5/2020
 
 ### Code run every two milliseconds
 
