@@ -88,7 +88,21 @@ abstract level rather than at a detailed hardware level.
 A set of libraries offering a hardware abstraction layer (HAL) to a higher level operating system
 (in our case the main programming running on the embedded device).
 
+## General Terms
+
 ### Unit tests
 
 A test designed to check the functionality of a single, isolated component. Typically they
 are self contained and require few inputs and outputs.
+
+### Hosted Target
+
+The term "hosted" specifically refers to the operating system on which the code is built. For
+instance, if you build on Linux, you can replace "hosted" with "Linux". "Running code on the hosted
+target" simply means running code on the operating system from which the code was built. Conversely,
+the MCB is a hardware target without an operating system, and is thus not a "hosted" environment.
+
+### Continuous Integration (CI)
+
+A practice where developers merge code changes frequently, during which automated builds and tests
+are run.
