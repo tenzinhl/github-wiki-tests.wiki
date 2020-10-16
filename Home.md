@@ -5,6 +5,7 @@
     - [Debian Linux Setup](./Complete-Setup-Guides/Debian-Linux-Setup)
     - [Windows WSL Setup](./Complete-Setup-Guides/Windows-WSL-Setup)
 - [Style Guide](./C++-ARUW-Style-Guide)
+- [Directory Structure](Directory-Structure)
 - [Drivers Architecture](Drivers-Architecture)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
