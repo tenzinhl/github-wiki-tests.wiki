@@ -7,6 +7,7 @@
 - [Style Guide](./C++-ARUW-Style-Guide)
 - [Directory Structure](Directory-Structure)
 - [Drivers Architecture](Drivers-Architecture)
+- [Build Targets Overview](#Build-Targets-Overview)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
 - Software Profiling
