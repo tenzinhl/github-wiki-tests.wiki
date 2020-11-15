@@ -8,6 +8,7 @@
 - [Directory Structure](Directory-Structure)
 - [Drivers Architecture](Drivers-Architecture)
 - [Build Targets Overview](Build-Targets-Overview)
+- [Command Subsystem Framework](Command-Subsystem-Framework)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
 - Software Profiling
