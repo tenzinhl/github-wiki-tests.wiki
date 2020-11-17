@@ -18,7 +18,7 @@ In addition to the general software requirements described [in the main reposito
 
 Let us start by plugging in the ST-Link to the MCB. An image with the JTAG port boxed on the MCB is shown below. When you plug in, make sure any external power supply is turned off.
 
-<img src="../uploads/robomaster_type_a_board.PNG" alt="robomaster board" width=400>
+<img src="uploads/robomaster_type_a_board.PNG" alt="robomaster board" width=400>
 
 Once everything is plugged in successfully, if this is the first time using an ST-Link, you should try to upload some code to insure this works before trying to debug. To do so, with VSCode open in the [project folder](https://gitlab.com/aruw/code-2019-2020/aruw-edu/-/wikis/Definitions#vscode-project-folder) for whichever repository you are trying to build type <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>, then select "Tasks: Run Task", then "Program - Debug". If you are successful, the command prompt should look something like this:
 
