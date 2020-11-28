@@ -33,6 +33,7 @@ aruw-mcb's README, see
 **Miscellaneous and Brainstorming**
 
 - [Style Guide](C++-ARUW-Style-Guide)
+- [Unit Test Guide](Unit-Test-Guide)
 - [Definitions](Definitions)
 - [Notes 7/4/2020](Notes-7.4.2020)
 - [OLED Serial Architecture Brainstorming](OLED-Serial-Architecture)
