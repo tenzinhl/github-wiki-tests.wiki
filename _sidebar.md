@@ -37,3 +37,4 @@ aruw-mcb's README, see
 - [Definitions](Definitions)
 - [Notes 7/4/2020](Notes-7.4.2020)
 - [OLED Serial Architecture Brainstorming](OLED-Serial-Architecture)
+- [OSS Award Wiki](https://github.com/MatthewMArnold/aruw-mcb-oss-award-wiki-2020/wiki)
