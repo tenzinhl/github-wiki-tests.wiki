@@ -1,7 +1,3 @@
-## Contents
-
-[[_TOC_]]
-
 ## Source control organization
 
 ### VSCode project folder 
