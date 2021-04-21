@@ -16,6 +16,7 @@
 - [Debugging With J-Link](Debugging-With-JLink)
 - [Git Tutorial](Git-Tutorial)
 - [How to Chip Erase the MCB](How-to-Chip-Erase-the-MCB)
+- [RoboMaster Server Setup](RoboMaster-Server-Setup)
 
 **Software Profiling**
 
