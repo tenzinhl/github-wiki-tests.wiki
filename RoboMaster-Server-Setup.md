@@ -100,3 +100,13 @@ if you are running the RoboMaster server on a Windows 10 machine.
 11. Refer to the referee system documentation for how to connect a robot to the server. With server
     configured correctly, the client should automatically accept robots when they are connected to
     the router.
+
+## Troubleshooting
+
+If you run into the following issue when attempting to connect your a robot to the server, try
+turning off your firewall and restarting your computer with firewalls turned off.
+
+<img src='uploads/server-firewall-bug.png'>
+
+## Setting up a NetGear Router
+
