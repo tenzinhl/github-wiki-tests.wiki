@@ -36,7 +36,7 @@ command to interact with.
 
 The description above was only an overview and **not** a complete description of the `Subsystem`'s
 functionality. I highly advise you to read the [Sphinx
-documentation](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_subsystem.html)
+documentation](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_subsystem.html)
 to fully understand how the `Subsystem` works.
 
 ## Command
@@ -55,7 +55,7 @@ the subsystem's `ExtendWrist()` function when appropriate.
 
 In addition to the description above, the `Command` class has a number of other features to be aware
 of. For details about the complete functionality of this class, refer to our [Sphinx
-documentation](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_command.html)
+documentation](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_command.html)
 
 ## Command Scheduler
 
@@ -72,7 +72,7 @@ scheduler is used in each comprised command object (read more on this below)._
 
 The other large portion of the command scheduler's job is deciding if a command can be added,
 outside of adding [default
-commands](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_subsystem.html#_CPPv4N7aruwlib7control9Subsystem17setDefaultCommandEP7Command).
+commands](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_subsystem.html#_CPPv4N7aruwlib7control9Subsystem17setDefaultCommandEP7Command).
 The following considerations must be made while attempting to add a command:
 - The scheduler must currently have registered every `Subsystem` in the `Command`'s list of
   `Subsystem` requirements.
@@ -85,7 +85,7 @@ The following considerations must be made while attempting to add a command:
 
 In addition to the description above, the `CommandScheduler` class has a number of other features to
 be aware of. For details about the complete functionality of this class, refer to our [Sphinx
-documentation](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_command_scheduler.html)
+documentation](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_command_scheduler.html)
 
 ## Command Mapper
 
@@ -123,7 +123,7 @@ Some concrete examples of remote mappings are as follows:
 
 In addition to the description above, you can find specific details about how to add mapping
 correctly to the `CommandMapper` via the [Sphinx
-documentation](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_command_mapper.html)
+documentation](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_command_mapper.html)
 
 ## Control Operator Interface
 
@@ -134,7 +134,7 @@ continuously and then interact with the control operator interface to receive re
 the chassis to move.
 
 For more details about the `ControlOperatorInterface` class, see our [Doxygen
-documentation](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_control_operator_interface.html).
+documentation](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_control_operator_interface.html).
 
 ## Comprised Command
 
@@ -223,4 +223,4 @@ a single key press to set in motion a number of complex robot events that span m
 using a comprised command is usually the way to go.
 
 For an alternative explanation of the `ComprisedCommand` class, see the [Doxygen
-documentation](https://aruw.gitlab.io/controls/aruw-mcb/api/classaruwlib_1_1control_1_1_comprised_command.html).
+documentation](https://aruw.gitlab.io/controls/aruwlib/api/classaruwlib_1_1control_1_1_comprised_command.html).

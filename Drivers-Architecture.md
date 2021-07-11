@@ -3,15 +3,15 @@ This page is designed to walk through how to interact with the codebase's driver
 ## Overview
 
 In the same way that Java has a global `System.out` stream to let you print without first
-constructing an output object, our embedded systems need ways to interact with many
-types of outside devices. In general, we refer to these as "Input/Output" (I/O) interfaces. For
-example, turning an LED on or off would be a type of I/O, as is controlling a motor or reading a
-sensor. These interfaces are called global since all other parts of the codebase interact with the
-single instance of this interface. In some embedded devices, it is common for an interface to store
-a global instance of itself that all other parts of the code uses. This becomes cluttered and
-overwhelming when many global instances are introduced and stored in separate locations. The issues
-with this system become especially clear when attempting to integrate all the global instances into
-a unit test environment.
+constructing an output object, our embedded systems need ways to interact with many types of outside
+devices. In general, we refer to these as "Input/Output" (I/O) interfaces. For example, turning an
+LED on or off would be a type of I/O, as is controlling a motor or reading a sensor. These
+interfaces are called global since all other parts of the codebase interact with the single instance
+of this interface. In some embedded devices, it is common for an interface to store a global
+instance of itself that all other parts of the code uses. This becomes cluttered and overwhelming
+when many global instances are introduced and stored in separate locations. The issues with this
+system become especially clear when attempting to integrate all the global instances into a unit
+test environment.
 
 The main drivers class present in this codebase is a container that stores global instances of
 common hardware and architecture interfaces. Members of this class are intended to be singletons,
@@ -59,15 +59,15 @@ public:
 };  // class Drivers
 ```
 
-As you can see, this class stores unique instances of all system-wide drivers. In the `Drivers` constructor, certain
-drivers are passed `this` on construction. Why this is done is explained below. You can also see
-that when in simulation mode, mock classes replace the actual driver instances. More detail on mock
-drivers is below as well. While these drivers are meant to be singletons, they are not declared
-`static`. This means we can avoid the difficulties of static global variables, which are very
-cumbersome to work with while writing [unit tests](Definitions#unit-tests). Instead we store a
-single instance of the `Drivers` class in `DriversSingleton.cpp` which is used while running on
-hardware. The `DriversSingleton` class is the only place in the non-simulation environment that can
-declare an instance of the `Drivers` class. This file defined as follows:
+As you can see, this class stores unique instances of all system-wide drivers. In the `Drivers`
+constructor, certain drivers are passed `this` on construction. Why this is done is explained below.
+You can also see that when in simulation mode, mock classes replace the actual driver instances.
+More detail on mock drivers is below as well. While these drivers are meant to be singletons, they
+are not declared `static`. This means we can avoid the difficulties of static global variables,
+which are very cumbersome to work with while writing [unit tests](Definitions#unit-tests). Instead
+we store a single instance of the `Drivers` class in `DriversSingleton.cpp` which is used while
+running on hardware. The `DriversSingleton` class is the only place in the non-simulation
+environment that can declare an instance of the `Drivers` class. This file defined as follows:
 
 ```cpp
 class DriversSingleton
@@ -124,12 +124,12 @@ device objects, subsystems, and commands.
 
 Removing global references allows for unit tests to be easily written for an isolated driver.
 Suppose you would like to write unit tests for the `DjiMotorTxHandler` class. Out of necessity,
-since the `DjiMotorTxHandler` in our environment depends on the `Can` class, we must also create
-a mock `Can` object for it to use. While running unit tests, the `Drivers` object's real drivers
-have been mocked using the googlemock mocking framework. Mocks have been declared in
-[`aruw-mcb/test/aruwlib/mocks`](https://gitlab.com/aruw/controls/aruw-mcb/-/tree/develop/aruw-mcb-project/test/aruwlib/mock),
-each of which have configurable behavior at runtime that can be defined in a unit test. This allows
-you to easily mock any function in the `can` class.
+since the `DjiMotorTxHandler` in our environment depends on the `Can` class, we must also create a
+mock `Can` object for it to use. While running unit tests, the `Drivers` object's real drivers have
+been mocked using the googlemock mocking framework. Mocks have been declared in
+[`test/mock`](https://gitlab.com/aruw/controls/aruwlib/-/tree/develop/test/mock), each of which have
+configurable behavior at runtime that can be defined in a unit test. This allows you to easily mock
+any function in the `can` class.
 
 The `CanMock` class is partially declared below:
 
@@ -168,6 +168,7 @@ TEST(DjiMotorTxHandler, processCanSendData_nothing_sent_when_CAN_busy)
 
 Since this page is not meant to go into detail about how to write unit tests, refer to the
 [googletest primer](https://github.com/google/googletest/blob/master/googletest/docs/primer.md) and
-the [googlemock cookbook](https://chromium.googlesource.com/external/github.com/google/googletest/+/HEAD/googlemock/docs/cook_book.md)
+the [googlemock
+cookbook](https://chromium.googlesource.com/external/github.com/google/googletest/+/HEAD/googlemock/docs/cook_book.md)
 for unit test semantics. The important takeaway is that the `Drivers` class can be easily integrated
 into a unit test framework with minimal overhead and on-hardware performance cost.

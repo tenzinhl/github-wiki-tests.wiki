@@ -140,8 +140,7 @@ Here, you are saying "I expect that in this test, `fs`'s `setDesirecRpm` functio
 once with the argument of 0. In the example above, `fs` is an instance of a
 `FrictionWheelSubsystemMock`, which has a well defined `setDesiredRpm` function according to
 GoogleMock specification. Since the procedure is pretty straight forward for creating a mock, this
-guide will not cover it. Instead, you may look in `test/aruwlib/mock` and `test/aruwsrc/mock` for
-some example mocks.
+guide will not cover it. Instead, you may look in `test/aruwlib/mock` for some example mocks.
 
 ### `ON_CALL`
 

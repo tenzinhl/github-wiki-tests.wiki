@@ -1,4 +1,5 @@
-These tests were carried out using `robot=TARGET_SOLDIER`, on the new soldier with all motors connected, running default commands.
+These tests were carried out using `robot=TARGET_SOLDIER`, on the new soldier with all motors
+connected, running default commands.
 
 ## Profiling vanilla develop per 7/5/2020
 
@@ -15,14 +16,16 @@ Drivers::djiMotorTxHandler.processCanSendData();
     - 309 microseconds to execute with no hardware connected.
         - `Drivers::mpu6500.read()`: 228 microseconds.
         - `Drivers::errorController.update()`: 10 microseconds.
-        - `Drivers::commandScheduler.run()`: 62 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
+        - `Drivers::commandScheduler.run()`: 62 microseconds (two `SystemErrors` are being added to
+          the scheduler each iteration, which take a significant time).
         - `Drivers::djiMotorTxHandler.processCanSendData()`: 9 microseconds.
 
 - Release build
     - 234 microseconds to execute with no hardware connected.
         - `Drivers::mpu6500.read()`: 178 microseconds.
         - `Drivers::errorController.update()`: 4 microseconds.
-        - `Drivers::commandScheduler.run()`: 47 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
+        - `Drivers::commandScheduler.run()`: 47 microseconds (two `SystemErrors` are being added to
+          the scheduler each iteration, which take a significant time).
         - `Drivers::djiMotorTxHandler.processCanSendData()`: 5 microseconds.
 
 ### IO update
@@ -60,7 +63,8 @@ getDrivers().djiMotorTxHandler.processCanSendData();
     - 232 microseconds to execute with no hardware connected.
         - `getDrivers().mpu6500.read()`: 177 microseconds
         - `getDrivers().errorController.update()`: 3 microseconds.
-        - `getDrivers().commandScheduler.run()`: 47 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
+        - `getDrivers().commandScheduler.run()`: 47 microseconds (two `SystemErrors` are being added
+          to the scheduler each iteration, which take a significant time).
         - `getDrivers().djiMotorTxHandler.processCanSendData()`: 5 microseconds
 
 ### IO update

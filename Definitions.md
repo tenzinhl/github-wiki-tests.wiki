@@ -5,8 +5,8 @@
 The root folder of the repository you are working with in VSCode. When you open up VSCode (to open,
 you can simply search for "VSCode" in the start menu), under "Start," select "Open folder...," then
 find the root directory of the repository you want to open. For example, suppose you have cloned
-aruw-mcb and want to open the project folder, you should find and open the folder `aruw-mcb`, and
-not any other folder.
+aruwlib and want to open the project folder, you should find and open the folder `aruwlib`, and not
+any other folder.
 
 ### `aruwlib`
 
@@ -55,8 +55,8 @@ the remote and to the receiver and subsequently the MCB.
 <img src="./uploads/remote_image.jpg" alt="remote" height=300px>
 
 ### modm
-> modm (pronounced like dial-up "modem") is a toolbox for building custom C++17 libraries tailored to
-your embedded device. modm generates startup code, HALs and their implementations, communication
+> modm (pronounced like dial-up "modem") is a toolbox for building custom C++17 libraries tailored
+to your embedded device. modm generates startup code, HALs and their implementations, communication
 protocols, drivers for external devices, BSPs, etc… in a modular, customizable process that you can
 fine-tune to your needs. [[1]](modm.io)
 
@@ -64,9 +64,10 @@ This is the way we interface with hardware.
 
 ### General-purpose input/output pin (GPIO)
 
-> A general-purpose input/output pin is an uncommitted digital signal pin on an integrated circuit or
-> electronic circuit board whose behavior---including whether it acts as input or output---is
-> controllable by the user at run time [[2]](https://en.wikipedia.org/wiki/General-purpose_input/output).
+> A general-purpose input/output pin is an uncommitted digital signal pin on an integrated circuit
+> or electronic circuit board whose behavior---including whether it acts as input or output---is
+> controllable by the user at run time
+> [[2]](https://en.wikipedia.org/wiki/General-purpose_input/output).
 
 ### Bit Banging
 
@@ -88,8 +89,8 @@ A set of libraries offering a hardware abstraction layer (HAL) to a higher level
 
 ### Unit tests
 
-A test designed to check the functionality of a single, isolated component. Typically they
-are self contained and require few inputs and outputs.
+A test designed to check the functionality of a single, isolated component. Typically they are self
+contained and require few inputs and outputs.
 
 ### Hosted Target
 

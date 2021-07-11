@@ -1,6 +1,8 @@
 ## Overview
 
-We follow the [Google C++ style guide](https://google.github.io/styleguide/cppguide.html). Below lists some exceptions to the style guide as well as some rules that are in the Google style guide but that we have not followed previously.
+We follow the [Google C++ style guide](https://google.github.io/styleguide/cppguide.html). Below
+lists some exceptions to the style guide as well as some rules that are in the Google style guide
+but that we have not followed previously.
 
 ## Naming conventions
 
@@ -18,13 +20,15 @@ We follow the [Google C++ style guide](https://google.github.io/styleguide/cppgu
 
 ### Additional general naming rules:
 - While naming, avoid using numbers in variables when appropriate.
-- For interfaces (which can be defined as classes that only have pure virtual functions), use the naming convention `ClassNameInterface`.
+- For interfaces (which can be defined as classes that only have pure virtual functions), use the
+  naming convention `ClassNameInterface`.
 
 ## Spacing
 
 - Use four spaces for indentations.
 - Code inside namespaces should not be indented (as per the Google C++ style guide).
-- In class declarations, `public` and `private` should be indented at the same level as the class name (see [class specific semantics for an example](#example-class)).
+- In class declarations, `public` and `private` should be indented at the same level as the class
+  name (see [class specific semantics for an example](#example-class)).
 
 ## Class specific semantics
 
@@ -32,7 +36,10 @@ We follow the [Google C++ style guide](https://google.github.io/styleguide/cppgu
     - Default (zero argument) constructor.
     - Copy constructor.
     - Assignment operator (operator=).
-- Declare `public` variables and functions at the top of the class and private variables and functions at the end. See below for an example class declaration, which provides more detail about the order of structs, enums, constants, variables, constructors, and functions inside a class declaration.
+- Declare `public` variables and functions at the top of the class and private variables and
+  functions at the end. See below for an example class declaration, which provides more detail about
+  the order of structs, enums, constants, variables, constructors, and functions inside a class
+  declaration.
 
 ### Example class:
 
@@ -72,9 +79,18 @@ private:
 
 ### Doxygen
 
-Since we use Doxygen to generate HTML documentation for our code, we must comment code in header files in a particular format. As a general rule of thumb, comments should generally follow javadoc style. The following formatting conventions apply to the `.hpp` file. Comments in functions and comments that you do not want Doxygen to parse into documentation do not have to follow this format.
-- For function comments, use: `/**` (see example below). Note: **do not** use single line comments (`///<`), as this causes problems while generating documentation.
-- For function declarations, write a short description on the first line. After a space, you should write any additional description necessary. At the bottom of the class comment, for each parameter write `@param[in/out]`, and then if the function returns something write `@return`. There are other tags that you should feel free to use where appropriate. Also use latex where appropriate. When there is a new line while writing `@<something>`, put 4 spaces after the `@` (hit tab twice in vscode with 4 spaces configured) Here is an example comment:
+Since we use Doxygen to generate HTML documentation for our code, we must comment code in header
+files in a particular format. As a general rule of thumb, comments should generally follow javadoc
+style. The following formatting conventions apply to the `.hpp` file. Comments in functions and
+comments that you do not want Doxygen to parse into documentation do not have to follow this format.
+- For function comments, use: `/**` (see example below). Note: **do not** use single line comments
+  (`///<`), as this causes problems while generating documentation.
+- For function declarations, write a short description on the first line. After a space, you should
+  write any additional description necessary. At the bottom of the class comment, for each parameter
+  write `@param[in/out]`, and then if the function returns something write `@return`. There are
+  other tags that you should feel free to use where appropriate. Also use latex where appropriate.
+  When there is a new line while writing `@<something>`, put 4 spaces after the `@` (hit tab twice
+  in vscode with 4 spaces configured) Here is an example comment:
 
 ```cpp
 /**
@@ -105,7 +121,13 @@ static float limitValue(
 
 ### Complex documentation
 
-For certain advanced documentation features such as tables, there is a particular style to follow in order for the feature to be generated properly. For more information about how to format complex documentation, first look at the below list of how-tos, then if you cannot find what you are looking for, see [Exhale's mastering doxygen guide](https://exhale.readthedocs.io/en/latest/mastering_doxygen.html). Note that certain things from the [Doxygen code commenting guide](https://www.doxygen.nl/manual/docblocks.html) will not work because of the additional Exhale formatter.
+For certain advanced documentation features such as tables, there is a particular style to follow in
+order for the feature to be generated properly. For more information about how to format complex
+documentation, first look at the below list of how-tos, then if you cannot find what you are looking
+for, see [Exhale's mastering doxygen
+guide](https://exhale.readthedocs.io/en/latest/mastering_doxygen.html). Note that certain things
+from the [Doxygen code commenting guide](https://www.doxygen.nl/manual/docblocks.html) will not work
+because of the additional Exhale formatter.
 
 - To write a comment that includes a code block, use the following format:
     ```cpp
@@ -129,7 +151,9 @@ For certain advanced documentation features such as tables, there is a particula
      * \f}
      */
     ``` 
-- When a table is needed, use reStructured text [grid tables](https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#grid-tables) wrapped in `\rst`, `\endrst` keywords. For example:
+- When a table is needed, use reStructured text [grid
+  tables](https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#grid-tables) wrapped in
+  `\rst`, `\endrst` keywords. For example:
     ```cpp
     /**
      * \rst
@@ -152,11 +176,15 @@ For certain advanced documentation features such as tables, there is a particula
 
 ## Good practices
 
-The following is a list of good practices that should be followed while writing code. Writing C++ code with good style means following good practices in addition to following the semantics laid out above.
+The following is a list of good practices that should be followed while writing code. Writing C++
+code with good style means following good practices in addition to following the semantics laid out
+above.
 
 - Always check for `nullptr` whenever working with pointers before using them.
 - Always check for divide by zero error while doing mathematical operations.
 - Always check for NaN and infinity while appropriate.
 - Whenever a function returns a status code check it before using whatever the function performed.
-- Only use default parameters when they should be used. Especially for initializing `Command`s, you should never default construct a `Command` to be `nullptr`.
-- See [comments](#comments), all classes should have an informative class comment detailing functionality/use (this should be directly above the class declaration).
+- Only use default parameters when they should be used. Especially for initializing `Command`s, you
+  should never default construct a `Command` to be `nullptr`.
+- See [comments](#comments), all classes should have an informative class comment detailing
+  functionality/use (this should be directly above the class declaration).

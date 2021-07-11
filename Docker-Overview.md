@@ -31,7 +31,7 @@ First off, the Docker container and any files inside of it, including any files 
 cloned repositories that are contained within it _are_ on your computer. Second, the location of a
 Docker image varies from operating system to operating system. Whether the Docker image runs a Linux
 environment or not also affects where the image is located. If you are specifically running Docker
-Desktop on Windows and your container is Linux based (as is the container that code from `aruw-mcb`
+Desktop on Windows and your container is Linux based (as is the container that code from `aruwlib`
 is run in), the container will be located in a minimal Hyper-V based [virtual
 environment](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview).
 For a more complete overview about Docker container paths, see
