@@ -21,6 +21,7 @@
 **Software Profiling**
 
 - [Profiling Main](Profiling-Main)
+- [Profiling Matrix Operations](Profiling-Matrix-Operations)
 
 **Full Setup Guides**
 
