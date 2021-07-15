@@ -51,3 +51,39 @@ Now that you have the environment, let's test it out! Press
 <kbd>Enter</kbd>. In this terminal, type `cd template-project && scons run-tests -j4` and press
 <kbd>Enter</kbd>. After building our code, it should run the tests and print a message indicating
 that all tests passed.
+
+## Optional: prevent Docker Desktop from running on startup
+
+By default, Docker will likely be configured to run on startup. Your mileage may vary, but this may
+be frustrating. If so, you can disable it! Open the Docker Desktop settings, which on Windows can be
+accessed via the Docker icon in the system tray:
+
+<img
+src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/851f134487d0743bb857c67c4adbbc43/image.png"
+width="250px">
+
+
+The "General" tab has a checkbox for disabling auto-start.
+
+<img
+src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/3f62cd700d1f47632df92d3c96accffd/image.png"
+width="500px">
+
+
+In the future, if you attempt to load the repository within the dev container and haven't manually
+started Docker, you will get the following error:
+
+<img
+src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/7e0672866e62f550c9f91b44d021e40b/image.png"
+width="500px">
+
+
+In this case, you can launch Docker manually and hit "Retry". On Windows, Docker Desktop can be
+started by searching for "docker" in the Start menu.
+
+<img
+src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/00f31defc4d7855b40777816a4962f12/image.png"
+width="300px">
+
+**We also recommend you _stop_ Docker when you're done! This can be done on Windows via the same
+icon in the system tray. This will help preserve battery life and RAM.**
