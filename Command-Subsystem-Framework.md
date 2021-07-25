@@ -51,6 +51,9 @@ below) and tell it what to do. Building on the example of the `WristSubsystem` d
 above section, a command to "move the wrist to a grabbing position" would be responsible for calling
 the subsystem's `ExtendWrist()` function when appropriate.
 
+Note that command instances are re-used: a single command could be initialized, run, finished, then
+later initialized again. **Ensure that `initialize()` resets any state stored in the command!**
+
 ### API Details
 
 In addition to the description above, the `Command` class has a number of other features to be aware
