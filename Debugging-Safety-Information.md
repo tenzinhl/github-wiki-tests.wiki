@@ -32,7 +32,7 @@ be avoided? That is what this document has been designed to teach you.
     -  In particular, this includes monitors or other breakable devices (and humans of course). The
        pellets can easily damage computer screens.
 
-- Always **insure you have an easy safe way to turn the robot off** in case of complete failure. If
+- Always **ensure you have an easy safe way to turn the robot off** in case of complete failure. If
   this means for testing having a battery outside the robot that can be turned off quickly and
   safely, do it.
     - When you do turn on a robot, have your hand over the battery switch so you can quickly turn it
@@ -41,7 +41,7 @@ be avoided? That is what this document has been designed to teach you.
 - When possible, **only plug in motors and actuators that you are currently testing.** When you are
   sure your new code works, then you can move on to testing the whole system.
 
-- Unless you have good reason to, **never step through debug while the MCB is controlling motors.**
+- Unless you have good reason to, **never step-through debug while the MCB is controlling motors.**
   Suppose you pause the program midway through execution somewhere. The motors have stopped
   receiving messages from the MCB, so they continue to execute the last command that has been given
   to them. If this means apply max current, this usually means the robot will go out of control.
@@ -51,7 +51,7 @@ be avoided? That is what this document has been designed to teach you.
 - When first testing motors, **comment out the line of code that sends messages to the motors
   (`Drivers::djiMotorTxHandler.processCanSendData();`)** and live watch the desired motor output of
   the motors you are testing. You can emulate the motor output by moving the motors by hand to
-  insure the desired output looks sane.
+  ensure the desired output looks sane.
 
 - After testing without sending messages to motors, you should next **limit the motor output to
   something less than the motor's maximum output.** For the GM6020 motor, whose maximum output is

@@ -6,6 +6,7 @@
 - [Build Targets Overview](Build-Targets-Overview)
 - [Drivers Architecture](Drivers-Architecture)
 - [Command Subsystem Framework](Command-Subsystem-Framework)
+- [Code Generation in User Projects](Code-Generation-in-User-Projects)
 - [Generated Documentation](https://aruw.gitlab.io/controls/aruwlib/)
 
 **Software Tools**
