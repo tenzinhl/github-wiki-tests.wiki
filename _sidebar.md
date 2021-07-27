@@ -36,3 +36,5 @@
 - [Style Guide](C++-ARUW-Style-Guide)
 - [Unit Test Guide](Unit-Test-Guide)
 - [Definitions](Definitions)
+
+_Submit edits to this wiki via the [taproot-wiki-review repo](https://gitlab.com/aruw/controls/taproot-wiki-review)._
