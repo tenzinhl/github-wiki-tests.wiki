@@ -15,7 +15,7 @@ for all supported targets and run unit tests.
 2. [Install Visual Studio Code](https://code.visualstudio.com/).
 3. [Install git](https://git-scm.com/).
 4. Open Visual Studio Code.
-5. On the left of the editor, click the "extensions" icon (lools like stacked squares). Search for
+5. On the left of the editor, click the "extensions" icon (looks like stacked squares). Search for
    "Remote - Containers" and press "Install".
 
    <img
