@@ -7,7 +7,7 @@
 - [Drivers Architecture](Drivers-Architecture)
 - [Command Subsystem Framework](Command-Subsystem-Framework)
 - [Code Generation in User Projects](Code-Generation-in-User-Projects)
-- [Generated Documentation](https://aruw.gitlab.io/controls/aruwlib/)
+- [Generated Documentation](https://aruw.gitlab.io/controls/taproot/)
 
 **Software Tools**
 
