@@ -28,6 +28,7 @@
 
 - [Windows Setup](Windows-Setup)
 - [Debian Linux Setup](Debian-Linux-Setup)
+- [Fedora Linux Setup](Fedora-Linux-Setup)
 - [Windows WSL Setup](Windows-WSL-Setup)
 - [Docker Container Setup](Docker-Container-Setup)
 
