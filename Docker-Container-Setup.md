@@ -52,6 +52,17 @@ Now that you have the environment, let's test it out! Press
 <kbd>Enter</kbd>. After building our code, it should run the tests and print a message indicating
 that all tests passed.
 
+## Reconnecting to the Docker container in the future
+
+Following the above instructions again _will_ work, but is not the most efficient way to reopen the
+container. Instead, from a new vscode window, select it from the "recent" menu:
+
+<img src="uploads/reopen_dev_container_from_recent.png" width="250px">
+
+Alternately, you can do so via the "Remote Explorer" pane:
+
+<img src="uploads/reopen_dev_container_from_pane.png" width="250px">
+
 ## Optional: prevent Docker Desktop from running on startup
 
 By default, Docker will likely be configured to run on startup. Your mileage may vary, but this may
