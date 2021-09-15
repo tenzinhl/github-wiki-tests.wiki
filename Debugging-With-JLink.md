@@ -35,7 +35,7 @@ Cortex-Debug extension are available.
 ## Setup
 
 If you have not done so already, download and install the software. See the [main repo's
-readme](https://gitlab.com/aruw/controls/aruwlib/-/blob/develop/README.md)
+readme](https://gitlab.com/aruw/controls/taproot/-/blob/develop/README.md)
 
 In the repository's [project folder](Definitions#vscode-project-folder) you are working in, build
 the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> +
@@ -62,7 +62,7 @@ The next page will prompt for connection settings. Select "SWD" for "Target Inte
     <img src="uploads/ozone_new_project_settings.PNG" alt="Ozone new project settings"> <br><br>
 
 Click next. The setup will now prompt you for ELF file. In the project file you are working in, find
-the `.elf` file associated with the build you just completed above. For aruwlib, this file will be
+the `.elf` file associated with the build you just completed above. For taproot, this file will be
 located in the folder `test-project/build/hardware/debug` and will be called `mcb-project.elf`.
 
 Select "Finish" and then save the newly created project file (<kbd>ctrl</kbd>+<kbd>S</kbd>, then

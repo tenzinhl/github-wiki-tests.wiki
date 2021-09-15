@@ -11,7 +11,7 @@ but that we have not followed previously.
 | Variables                                 | `camelCase`                         |
 | Variables belonging to classes            | `camelCase`                         | |
 | Functions                                 | `camelCase()`                       | |
-| Header guards                             | `FILE_NAME_HPP_`                    | If the file is named `FileName.hpp`. |
+| Header guards                             | `FILE_NAME_HPP_`                    | If the file is named `file_name.hpp`. |
 | `endif` comment for header guard          | `endif  // FILE_NAME_HPP_`          | The `endif` comment at the end of the header file should match the `ifndef` at the beginning of the header file. |
 | class file name                           | `class_name.hpp` and `class_name.cpp` | Previously we  used the format `ClassName.hpp` and `ClassName.cpp`. |
 | file without a class                      | `file_name.hpp` and `file_name.cpp` | |
@@ -72,8 +72,7 @@ private:
 
 ## Include semantics
 
-- When using the `aruwlib` files inside of `aruwlib`, use quotes to include these files.
-- When using the `aruwlib` files outside of `aruwlib`, use brackets to include these files.
+- Use brackets for library headers, use quotes for all other files (including `modm` files).
 
 ## Comments
 
@@ -83,8 +82,8 @@ Since we use Doxygen to generate HTML documentation for our code, we must commen
 files in a particular format. As a general rule of thumb, comments should generally follow javadoc
 style. The following formatting conventions apply to the `.hpp` file. Comments in functions and
 comments that you do not want Doxygen to parse into documentation do not have to follow this format.
-- For function comments, use: `/**` (see example below). Note: **do not** use single line comments
-  (`///<`), as this causes problems while generating documentation.
+- For function comments, use: `/**` (see example below). Note: if you use single line comments,
+  (i.e. `///`), these must follow the line being documented.
 - For function declarations, write a short description on the first line. After a space, you should
   write any additional description necessary. At the bottom of the class comment, for each parameter
   write `@param[in/out]`, and then if the function returns something write `@return`. There are
@@ -117,6 +116,8 @@ static float limitValue(
     const ContiguousFloat& valueToLimit,
     const ContiguousFloat& min,
     const ContiguousFloat& max);
+
+static constexpr float COOL_VALUE = 42.0f;  /// This is a magic number.
 ```
 
 ### Complex documentation

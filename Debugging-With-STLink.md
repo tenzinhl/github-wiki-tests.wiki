@@ -11,7 +11,7 @@ debugging.
 ## Necessary software
 
 In addition to the general software requirements described [in the main
-repository](https://gitlab.com/aruw/controls/aruwlib/-/blob/develop/README.md), it is important to
+repository](https://gitlab.com/aruw/controls/taproot/-/blob/develop/README.md), it is important to
 have the ST-Link V2 driver. If you don't already have it, refer to the main repository for how to
 download it.
 

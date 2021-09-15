@@ -5,10 +5,10 @@
 The root folder of the repository you are working with in VSCode. When you open up VSCode (to open,
 you can simply search for "VSCode" in the start menu), under "Start," select "Open folder...," then
 find the root directory of the repository you want to open. For example, suppose you have cloned
-aruwlib and want to open the project folder, you should find and open the folder `aruwlib`, and not
+taproot and want to open the project folder, you should find and open the folder `taproot`, and not
 any other folder.
 
-### `aruwlib`
+### `taproot`
 
 **This code is reused from year to year and is not specific to any particular robot.**
 

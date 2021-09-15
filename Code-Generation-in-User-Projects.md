@@ -11,7 +11,7 @@ Prefer contributing changes to the upstream Taproot project, or forking the libr
 your submodule at this new fork. As a last resort, code edits can be made, but will increase
 maintenance overhead. 
 
-The [template project](https://gitlab.com/aruw/controls/aruwlib-template-project) provides an
+The [template project](https://gitlab.com/aruw/controls/taproot-template-project) provides an
 example of this configuration in practice.
 
 ## Diagram
