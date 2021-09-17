@@ -1,12 +1,12 @@
 This guide is designed for Ubuntu 18.04 and 20.04 LTS. With this setup, full unit testing
 functionality and deploying to the MCB functionality is supported.
 
-__**Note:** this guide assumes your are cloning and working with the aruwlib repository but the
+__**Note:** this guide assumes your are cloning and working with the taproot repository but the
 guide is generic enough to be used with [aruw-mcb](https://gitlab.com/aruw/controls/aruw-mcb),
-[aruwlib-template-project](https://gitlab.com/aruw/controls/aruwlib-template-project),
-[aruwlib-examples](https://gitlab.com/aruw/controls/aruwlib-examples), or
+[taproot-template-project](https://gitlab.com/aruw/controls/taproot-template-project),
+[taproot-examples](https://gitlab.com/aruw/controls/taproot-examples), or
 [aruw-edu](https://gitlab.com/aruw/controls/aruw-edu). To use this guide with any of these projects,
-clone the respective repository instead of aruwlib.__
+clone the respective repository instead of taproot.__
 
 1. Run the following commands in a terminal:
     ```
@@ -85,13 +85,13 @@ clone the respective repository instead of aruwlib.__
     insure the ST-Link driver is properly installed.
 18. Download and install [VSCode](https://code.visualstudio.com/download).
 19. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git
-    clone --recursive https://gitlab.com/aruw/controls/aruwlib.git`.
+    clone --recursive https://gitlab.com/aruw/controls/taproot.git`.
     - _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
 20. Restart your computer to insure all installs have been updated.
 
 ## VSCode setup guide
 
-1. Open the `aruwlib` folder in VSCode. The first time you try to open this folder, you can start
+1. Open the `taproot` folder in VSCode. The first time you try to open this folder, you can start
    VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...".
 2. When you open up the folder, VSCode should prompt you to install the recommended extensions.
    Click "install recommended extensions". You should now have the "C/C++", "Cortex-Debug", and

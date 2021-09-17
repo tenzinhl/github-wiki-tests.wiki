@@ -43,7 +43,7 @@
 
     VSCode can be installed [from microsoft](https://code.visualstudio.com/download); however, I highly recommend installing via flatpak [from Flathub](https://flathub.org/apps/details/com.visualstudio.code) instead. The advantages include ensuring that VS Code runs in a sandbox, and making sure that updates are handled centrally through Flatpak (good practice on Linux), rather than by the application itself.
 
-2. Open the `aruwlib` folder in VSCode. The first time you try to open this folder, you can start
+2. Open the `taproot` folder in VSCode. The first time you try to open this folder, you can start
    VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...".
 2. When you open up the folder, VSCode should prompt you to install the recommended extensions.
    Click "install recommended extensions". You should now have the "C/C++", "Cortex-Debug", and

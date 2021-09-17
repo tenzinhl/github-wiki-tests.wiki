@@ -127,19 +127,19 @@ Suppose you would like to write unit tests for the `DjiMotorTxHandler` class. Ou
 since the `DjiMotorTxHandler` in our environment depends on the `Can` class, we must also create a
 mock `Can` object for it to use. While running unit tests, the `Drivers` object's real drivers have
 been mocked using the googlemock mocking framework. Mocks have been declared in
-[`test/mock`](https://gitlab.com/aruw/controls/aruwlib/-/tree/develop/test/mock), each of which have
+[`test/mock`](https://gitlab.com/aruw/controls/taproot/-/tree/develop/test/mock), each of which have
 configurable behavior at runtime that can be defined in a unit test. This allows you to easily mock
 any function in the `can` class.
 
 The `CanMock` class is partially declared below:
 
 ```cpp
-class CanMock : public aruwlib::can::Can
+class CanMock : public tap::can::Can
 {
 public:
     ...
-    MOCK_METHOD(bool, isReadyToSend, (aruwlib::can::CanBus bus), (const override));
-    MOCK_METHOD(bool, sendMessage, (aruwlib::can::CanBus bus, const modm::can::Message &message), (override));
+    MOCK_METHOD(bool, isReadyToSend, (tap::can::CanBus bus), (const override));
+    MOCK_METHOD(bool, sendMessage, (tap::can::CanBus bus, const modm::can::Message &message), (override));
 }
 ```
 

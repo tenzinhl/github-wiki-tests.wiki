@@ -1,4 +1,4 @@
-This is a brief guide on the directory layout of `aruwlib`.
+This is a brief guide on the directory layout of `taproot`.
 
 ## .`gitlab`
 
@@ -11,7 +11,7 @@ Contains VSCode project settings and tasks for building code through the VSCode 
 ## `build_tools`
 
 Contains tooling used to build generated code. Files in this directory may be generated and used in
-projects that utilize aruwlib.
+projects that utilize taproot.
 
 ## `docs`
 
@@ -30,14 +30,14 @@ builds.
 
 ## `src`
 
-Contains all header and source files that are a part of aruwlib.
+Contains all header and source files that are a part of taproot.
 
 ## `test`
 
-Contains all tests for aruwlib that validate the correctness of the library code.
+Contains all tests for taproot that validate the correctness of the library code.
 
 ## `test-project`
 
-Contains a test project that aruwlib. It can be used for basic testing and as a generation/build
+Contains a test project that taproot. It can be used for basic testing and as a generation/build
 smoke-test. However, changes made by ARUW members should typically be tested in the context of
 aruw-mcb before being merged here.

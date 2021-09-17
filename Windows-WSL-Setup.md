@@ -3,12 +3,12 @@ utilizes Windows WSL, Ubuntu 18.04 LTS, thus allowing you to run Linux based uni
 is not fully supported, you will need to manually deploy to the MCB via OpenOCD or Ozone. If you are
 using this setup, check with a team lead for help with deploying.
 
-__**Note:** this guide assumes your are cloning and working with the aruwlib repository but the
+__**Note:** this guide assumes your are cloning and working with the taproot repository but the
 guide is generic enough to be used with [aruw-mcb](https://gitlab.com/aruw/controls/aruw-mcb),
-[aruwlib-template-project](https://gitlab.com/aruw/controls/aruwlib-template-project),
-[aruwlib-examples](https://gitlab.com/aruw/controls/aruwlib-examples), or
+[taproot-template-project](https://gitlab.com/aruw/controls/taproot-template-project),
+[taproot-examples](https://gitlab.com/aruw/controls/taproot-examples), or
 [aruw-edu](https://gitlab.com/aruw/controls/aruw-edu). To use this guide with any of these projects,
-clone the respective repository instead of aruwlib.__
+clone the respective repository instead of taproot.__
 
 1. Enable WSL for Windows. The majority of this guide comes from
    [here](https://www.windowscentral.com/install-windows-subsystem-linux-windows-10).
@@ -98,9 +98,9 @@ clone the respective repository instead of aruwlib.__
     - Your "c" drive can be found via `cd /mnt/c`. From there, you can navigate using `cd` to a
       directory where you would like the cloned repository to be stored.
     - Once you have navigated to your desired directory, in the terminal type `git clone --recursive
-      https://gitlab.com/aruw/controls/aruwlib.git`.
+      https://gitlab.com/aruw/controls/taproot.git`.
         - _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
-16. Open the `aruwlib` folder in your WSL version of VSCode. The first time you try to open this
+16. Open the `taproot` folder in your WSL version of VSCode. The first time you try to open this
     folder, you can start VSCode, then in the "Welcome" page, under the "Start" menu, find "Open
     folder...".
 17. When you open up the folder, VSCode should prompt you to install the recommended extensions.

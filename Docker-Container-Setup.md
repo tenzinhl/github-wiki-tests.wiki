@@ -22,7 +22,7 @@ for all supported targets and run unit tests.
    src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/082462149c27caeba5aad30f5a504285/image.png"
    width="500px">
 6. Copy this URL onto your clipboard:
-   `https://gitlab.com/aruw/controls/aruwlib-template-project.git`
+   `https://gitlab.com/aruw/controls/taproot-template-project.git`
 7. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> and search for "Remote-Containers: Clone
    repository in container volume...". Press enter.
 

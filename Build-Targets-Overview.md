@@ -1,13 +1,13 @@
-When building your code with `aruwlib` and the provided build tooling, there are a few `target`s
+When building your code with `taproot` and the provided build tooling, there are a few `target`s
 that one can select to build. In particular, you may choose to build for either the hosted or MCB
 target. While running on the hosted target, you may choose to run _either_ the unit test suite or
 the simulator. For the discussion below, note that the directory structure of your project is assumed to be as follows:
 
 ```
 |-- <your project name>-project
-|   |-- aruwlib
-|   |   |-- src                 (directory containing aruwlib source code)
-|   |   |-- test                (directory containing aruwlib tests)
+|   |-- taproot
+|   |   |-- src                 (directory containing taproot source code)
+|   |   |-- test                (directory containing taproot tests)
 |   |-- src                     (directory containing your source code)
 |   |-- test                    (directory containing your tests)
 |   |-- SConstruct              (build file)
@@ -30,8 +30,8 @@ This is (currently) independent of any simulation CV does.
 
 ### Unit Test Environment
 
-The unit test environment runs all the unit tests in `/test` and `/aruwlib/test`.
-Everything in `/src` and `/aruwlib/src` is compiled except for `main.cpp` In the codebase, when
+The unit test environment runs all the unit tests in `/test` and `/taproot/test`.
+Everything in `/src` and `/taproot/src` is compiled except for `main.cpp` In the codebase, when
 the unit test environment is enabled, the `ENV_UNIT_TESTS` macro is enabled.
 
 ## MCB Target

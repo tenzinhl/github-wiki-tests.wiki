@@ -1,12 +1,12 @@
 This setup is depreciated because our unit testing environment must run on a Linux based OS.
 However, this guide is still complete and will allow you to develop and deploy to the MCB.
 
-__**Note:** this guide assumes your are cloning and working with the aruwlib repository but the
+__**Note:** this guide assumes your are cloning and working with the taproot repository but the
 guide is generic enough to be used with [aruw-mcb](https://gitlab.com/aruw/controls/aruw-mcb),
-[aruwlib-template-project](https://gitlab.com/aruw/controls/aruwlib-template-project),
-[aruwlib-examples](https://gitlab.com/aruw/controls/aruwlib-examples), or
+[taproot-template-project](https://gitlab.com/aruw/controls/taproot-template-project),
+[taproot-examples](https://gitlab.com/aruw/controls/taproot-examples), or
 [aruw-edu](https://gitlab.com/aruw/controls/aruw-edu). To use this guide with any of these projects,
-clone the respective repository instead of aruwlib.__
+clone the respective repository instead of taproot.__
 
 1. Download
    [arm-gcc-toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
@@ -66,7 +66,7 @@ clone the respective repository instead of aruwlib.__
 
 ## VSCode setup guide
 
-1. Open the `aruwlib` folder in VSCode. The first time you try to open this folder, you can start
+1. Open the `taproot` folder in VSCode. The first time you try to open this folder, you can start
    VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". 
 2. When you open up the folder, VSCode should prompt you to install the recommended extensions.
    Click "install recommended extensions". You should now have the "C/C++", "Cortex-Debug", and

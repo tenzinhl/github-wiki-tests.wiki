@@ -56,8 +56,8 @@ Lets now walk through typical workflow of creating some unit tests.
    present in the `src` directory whose name matches that of the file you are writing tests for with
    the suffix `Tests` (or `_tests` if the code you are writing tests for is in a file that uses
    snake case). For example, if you are writing tests for code in the file
-   `src/aruwlib/foo/Bar.cpp`, create the file `test/aruwlib/foo/BarTests.cpp` (or
-   `test/aruwlib/foo/bar_tests.cpp` if the source file is named `src/aruwlib/foo/bar.cpp`).
+   `src/tap/foo/Bar.cpp`, create the file `test/tap/foo/BarTests.cpp` (or
+   `test/tap/foo/bar_tests.cpp` if the source file is named `src/tap/foo/bar.cpp`).
 2. In the source test file in the `test` directory, create a new test by `#include`ing
    `<gtest/gtest.h>` and then creating a `TEST`. A `TEST` looks like this:
    ```cpp
@@ -140,7 +140,7 @@ Here, you are saying "I expect that in this test, `fs`'s `setDesirecRpm` functio
 once with the argument of 0. In the example above, `fs` is an instance of a
 `FrictionWheelSubsystemMock`, which has a well defined `setDesiredRpm` function according to
 GoogleMock specification. Since the procedure is pretty straight forward for creating a mock, this
-guide will not cover it. Instead, you may look in `test/aruwlib/mock` for some example mocks.
+guide will not cover it. Instead, you may look in `test/tap/mock` for some example mocks.
 
 ### `ON_CALL`
 
