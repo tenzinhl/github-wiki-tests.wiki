@@ -75,21 +75,20 @@ clone the respective repository instead of taproot.__
 13. Download the [latest
     version](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
     of the arm-none-eabi toolchain. You will need to do this via the Ubuntu 18.04 terminal as well.
-    In particular, download "gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2". 
     - You can do the download on your windows machine, then in the Ubuntu terminal navigate to where
       the folder was downloaded using `cd`. Note that the "c" drive is located in `/mnt/c`.
     - Once you have found the folder, I recommend moving it somewhere permanent via `mv
       path/to/folder/folder-name path/to/destination`
     - Unzip the file through the Ubuntu terminal. This can be accomplished via `tar -xvf filename`,
       where `filename` is the name of the tar you downloaded.
-14. Add the `/bin` folder of `gcc-arm-none-eabi-9-2020-q2-update` to your path:
+14. Add the `/bin` folder of `gcc-arm-none-eabi-<version>-update` to your path (where `<version>` is the compiler version you downloaded):
     - Open `~/.bashrc` with VSCode (`code ~/.bashrc`).
     - Scroll down to the end of the file, and right above `PATH="$HOME/.local/bin:$PATH"`, type
       this:
         ```
-        PATH=path/to/gcc-arm-none-eabi-9-2020-q2-update/bin:$PATH
+        PATH=path/to/gcc-arm-none-eabi-<version>-update/bin:$PATH
         ```
-       Where `path/to/gcc-arm-none-eabi-9-2020-q2-update` is replaced with your own path to the
+       Where `path/to/gcc-arm-none-eabi-<version>-update` is replaced with your own path to the
        toolchain.
 15. Clone this repository:
     - **Important:** In the WSL terminal you have open, you should navigate away from `~/` (your WSL
