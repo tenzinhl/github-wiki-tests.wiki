@@ -28,11 +28,9 @@ clone the respective repository instead of taproot.__
         export PATH
         ```
     - Save the new updates.
-3. Download the [latest
+3. Download and untar the [latest
    version](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
-   of the arm-none-eabi toolchain. In particular, download
-   "gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2", and unzip the file (`tar -xvf
-   gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2`).
+   of the arm-none-eabi toolchain.
 4. Add the `/bin` folder of `gcc-arm-none-eabi-9-2020-q2-update` to your path:
     - Open `~/.bashrc` with a text editor.
     - Scroll down to the end of the file, and right above `PATH="$HOME/.local/bin:$PATH"`, type
