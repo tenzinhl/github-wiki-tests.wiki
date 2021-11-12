@@ -1,92 +1,113 @@
-This setup is depreciated because our unit testing environment must run on a Linux based OS.
-However, this guide is still complete and will allow you to develop and deploy to the MCB.
+Download/install the following tools:
 
-__**Note:** this guide assumes your are cloning and working with the taproot repository but the
-guide is generic enough to be used with [aruw-mcb](https://gitlab.com/aruw/controls/aruw-mcb),
-[taproot-template-project](https://gitlab.com/aruw/controls/taproot-template-project),
-[taproot-examples](https://gitlab.com/aruw/controls/taproot-examples), or
-[aruw-edu](https://gitlab.com/aruw/controls/aruw-edu). To use this guide with any of these projects,
-clone the respective repository instead of taproot.__
+- **Python 3.8 or greater**
 
-1. Download
-   [arm-gcc-toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads).
-   When you open downloads page, you will see a number of installers. Choose the .zip version of
-   newest toolchain release. Extract the contents of the downloaded file to a permanent location of
-   your choice.
-2. Download the latest version of [openocd](https://gnutoolchains.com/arm-eabi/openocd/). Download
-   the newest version of the software and extract the files to a permanent location. The downloaded
-   file is of type `.7zip`, so you will need a way to extract 7zip files, either by installing the
-   7zip extractor or by using an online unzipper.
-3. Download and install [anaconda](https://www.anaconda.com/distribution/). During installation of
-   Anaconda, make sure to check the 'Add to PATH' box.
-4. Add the path of the `/bin` directories of OpenOCD and the GNU Toolchain to your PATH environment
-   variable.
-    - In your Start menu, search for "environment" and select "Edit the system environment
-      variables."
+  Notes:
+  - **Do not** use Python 3.10. Many packages lack pre-built binaries for it.
+  - **Do not** use the Python installation that comes with Windows. Install Python fresh.
 
-    - In the "User variables for _{your username here}_", where _{your username here}_ is a
-      placeholder for your actual name. Double click on "Path."<br><br>
-      <img
-      src="https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/uploads/49592ade19d3a60bb0377d1ae54fd3e6/EnvironmentVarsMain.jpg"
-      height="500px">
+  Check **Add Python 3.X to PATH** in the installer.
 
-    - In "Edit environment variable," click "New."<br><br>
-      <img
-      src="https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/uploads/8979edf979083ace722dba00883ad153/EnvironmentVarsPathVar.jpg"
-      height="500px">
+  Official download: https://www.python.org/downloads/
 
-    - Add the absolute path of the `/bin` directory of one of the tools listed above to the box that
-      shows up after you click "New". Repeat this process for all of the necessary paths listed
-      above.<br><br>
-      <img
-      src="https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/uploads/171f2c159ee4a765680aa7222627a7ec/EnvironmentVarsPathAddition.jpg"
-      height="500px">
+- **git**
 
-    - Select "OK."
-5. Download and run the the [ST-Link V-2 driver](https://www.st.com/en/development-tools/stsw-link009.html)
-   installer.
-6. Download and install the J-Link driver, Ozone, and J-Scope from the
-   [Segger website](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack).
-   This is only needed if you plan on using a J-Link for development and debugging.
-7. Open anaconda prompt (type "Anaconda Prompt" into the start menu to start the prompt) and run the
-   following commands: <br>
-    ```
-    conda create --name modm python=3 pip
-    activate modm
-    conda install -c conda-forge git pywin32
-    pip install jinja2 scons future pyelftools lbuild
-    ```
-8. Download and install [VSCode](https://code.visualstudio.com/download).
-9. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone
-   --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
-    - _If you forget the `--recursive`, run: `git submodule update --init --recursive`._
-10. Restart your computer to insure all installs have been updated.
+  Official download: https://git-scm.com/downloads
 
-## VSCode setup guide
+- **Visual Studio Code**
 
-1. Open the `taproot` folder in VSCode. The first time you try to open this folder, you can start
-   VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". 
-2. When you open up the folder, VSCode should prompt you to install the recommended extensions.
-   Click "install recommended extensions". You should now have the "C/C++", "Cortex-Debug", and
-   "aruw robot chooser" extensions.
-    - If you do not, in extensions: marketplace (to open, type
-      <kbd>Ctrl</kbd>+<kbd>shift</kbd>+<kbd>X</kbd>), search "@recommended" and install all under
-      "WORKSPACE RECOMMENDED".
-3. For VSCode intellisense to work properly, you need to add your compiler path to the .vscode
-   project folder. To do so, type <kbd>ctrl</kbd>+<kbd>P</kbd>, type `>c/c++ edit configurations
-   (JSON)`, and hit enter. This will generate a `c_cpp_properties.json` file with some default
-   settings. Replace the contents of this file with the below json. Edit the "compilerPath" setting
-   so it matches the example below. In particular, the "compilerPath" option should be the absolute
-   path name to your version of `arm-none-eabi-gcc.exe` that you just installed above, which will be
-   located in the arm-gcc-toolchain's `/bin` folder.
-```json
-{
-    "configurations": [
-        {
-            "name": "Win32",
-            "compilerPath": "C:/path/to/bin/arm-none-eabi-gcc.exe"
-        }
-    ],
-    "version": 4
-}
-```
+  Official download: https://code.visualstudio.com/download
+
+- **ARM GNU toolchain with gdb.**
+
+  When the installation finishes, make sure to check "Add path to environment variable".
+
+  Official download: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+
+  Select the win32 `.exe` ending in `-win32.exe`, e.g. `gcc-arm-none-eabi-10-2020-q4-major-win32.exe`.
+
+- **OpenOCD**
+
+  Official download: https://github.com/xpack-dev-tools/openocd-xpack/releases/
+
+  Select the x64 Windows version ending in `-win32-x64.zip`, e.g. `xpack-openocd-0.10.0-15-win32-x64.zip`.
+
+  Unzip it to a known location and [follow the instructions below](#appendix-adding-directories-to-your-path)
+  to add the `bin` directory to your PATH. The full path should look like `C:\tools\xpack-openocd-0.10.0-15\bin`. 
+
+- **ST-Link Driver**
+
+  Official download: http://www.st.com/en/embedded-software/stsw-link009.html
+
+  Google Drive mirror (currently private to ARUW): https://drive.google.com/file/d/1m4dv3zL_lruf89O9ft9EJCFlwj8BoZne/view?usp=sharing
+
+  The "Google Drive mirror" should be preferred when possible due to ST's sign-up requirement.
+
+- **gcc and g++ compilers**
+
+  Official download: https://winlibs.com/
+
+  Download the latest "UCRT" Win64 version as a ZIP file.
+
+  Unzip it to a known location and [follow the instructions below](#appendix-adding-directories-to-your-path)
+  to add the `mingw64/bin` directory to your PATH. The full path should look like
+  `C:\tools\winlibs-x86_64-posix-seh-gcc-11.2.0-llvm-13.0.0-mingw-w64ucrt-9.0.0-r2\mingw64\bin`. 
+
+- **googletest library**
+
+  Download (custom build): https://github.com/uw-advanced-robotics/googletest-gcc-windows-builds/releases
+
+  Download the latest release.
+
+  Unzip it to a known location and then double-click `install.bat` in the root folder.
+
+- (Optional)  **J-Link driver, Ozone, and J-Scope**
+
+  The J-Link provides enhanced debugging capabilities, including graphing live data.
+  This software is only needed if you plan on using a J-Link for development and debugging.
+
+  Official download: https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack
+
+- (Optional) **Windows Terminal**
+
+  This is entirely unnecessary, but makes it much more pleasant to use Command Prompt and/or
+  PowerShell.
+
+  Official download: https://docs.microsoft.com/en-us/windows/terminal/install
+
+When asked to run commands in the future, you should do so in a PowerShell terminal (optionally,
+within Windows Terminal).
+
+Visit the README of the repo you are working in to find next steps. You'll want to:
+- Clone your repository
+- Build the project and run the tests to confirm your environment is set up correctly
+
+## Appendix: Adding directories to your PATH
+
+Commands run in the terminal use an "environment variable" called `PATH` to find runnable programs.
+Most installers will automatically add their programs to PATH, but some of our tools don't have
+installers, so we have to do it by hand.
+
+To add one or more directories to `PATH`:
+  - Open _Start_ and search for "environment" to find "Edit the system environment variables". Click
+    "Environment Variables...".
+  - Double-click `Path` under the "User variables for &lt;Username&gt;"
+
+    <details>
+    <summary>Click to see screenshot</summary>
+    <img src="uploads/windows_path_environment_var.jpg" height="500px">
+    </details>
+  - Click "New" and paste in the absolute path to the folder you want to add. Usually, it's a path
+    to a folder called `bin`, e.g. `C:\tools\xpack-openocd-0.10.0-15\bin`. You can do this for
+    multiple paths.
+
+    <details>
+    <summary>Click to see screenshot</summary>
+    <img src="uploads/windows_env_var_new_button.jpg" height="500px">
+    </details>
+
+    <details>
+    <summary>Click to see screenshot</summary>
+    <img src="uploads/windows_env_var_new_path_entry.jpg" height="500px">
+    </details>
+  - Click "Ok" twice
