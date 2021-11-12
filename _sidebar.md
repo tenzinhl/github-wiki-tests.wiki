@@ -6,8 +6,11 @@
 - [Build Targets Overview](Build-Targets-Overview)
 - [Drivers Architecture](Drivers-Architecture)
 - [Command Subsystem Framework](Command-Subsystem-Framework)
-- [Code Generation in User Projects](Code-Generation-in-User-Projects)
 - [Generated Documentation](https://aruw.gitlab.io/controls/taproot/)
+
+**Using Taproot**
+- [Upgrading a Taproot project](Upgrading-a-Taproot-project)
+- [Code Generation in User Projects](Code-Generation-in-User-Projects)
 
 **Software Tools**
 
@@ -24,13 +27,14 @@
 - [Profiling Main](Profiling-Main)
 - [Profiling Matrix Operations](Profiling-Matrix-Operations)
 
-**Full Setup Guides**
+**System Setup Guides**
 
 - [Windows Setup](Windows-Setup)
 - [Debian Linux Setup](Debian-Linux-Setup)
 - [Fedora Linux Setup](Fedora-Linux-Setup)
-- [Windows WSL Setup](Windows-WSL-Setup)
+- [macOS Setup](macOS-Setup)
 - [Docker Container Setup](Docker-Container-Setup)
+- (deprecated) [Windows WSL Setup](Windows-WSL-Setup)
 
 **Miscellaneous and Brainstorming**
 
