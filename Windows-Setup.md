@@ -78,6 +78,8 @@ Download/install the following tools:
 When asked to run commands in the future, you should do so in a PowerShell terminal (optionally,
 within Windows Terminal).
 
+**Close (and reopen if necessary) any existing terminal sessions or Visual Studio Code windows.**
+
 Visit the README of the repo you are working in to find next steps. You'll want to:
 - Clone your repository
 - Build the project and run the tests to confirm your environment is set up correctly
