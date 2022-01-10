@@ -44,13 +44,13 @@ public:
     {
     }
 
-#ifndef ENV_SIMULATOR
-public:
+#if defined(PLATFORM_HOSTED) && defined(ENV_UNIT_TESTS)
     // Mock instances of all singletons, for sim environment
     CanMock can;
     ...
-    DjiMotorTxHandlerMock;
+    DjiMotorTxHandlerMock djiMotorTxHandler;
 #else
+public:
     // Instance of all singletons
     can::Can can;
     ...
