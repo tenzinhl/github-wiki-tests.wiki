@@ -82,8 +82,9 @@ Since we use Doxygen to generate HTML documentation for our code, we must commen
 files in a particular format. As a general rule of thumb, comments should generally follow javadoc
 style. The following formatting conventions apply to the `.hpp` file. Comments in functions and
 comments that you do not want Doxygen to parse into documentation do not have to follow this format.
-- For function comments, use: `/**` (see example below). Note: if you use single line comments,
-  (i.e. `///`), these must follow the line being documented.
+- For comments that span more than one line, use `/**` (see example below).
+- For comments that span a single line, use `///` if the comment comes before the thing being
+  documented or `///<` if the comment trails the thing being documented (see below for an example).
 - For function declarations, write a short description on the first line. After a space, you should
   write any additional description necessary. At the bottom of the class comment, for each parameter
   write `@param[in/out]`, and then if the function returns something write `@return`. There are
@@ -117,7 +118,10 @@ static float limitValue(
     const ContiguousFloat& min,
     const ContiguousFloat& max);
 
-static constexpr float COOL_VALUE = 42.0f;  /// This is a magic number.
+/// This is gravity...an amazing single line comment before the variable
+static constexpr float GRAVITY = 9.81f;
+
+static constexpr float COOL_VALUE = 42.0f;  ///< This is a magic number (comment after variable requires "///<" to associate comment properly).
 ```
 
 ### Complex documentation
