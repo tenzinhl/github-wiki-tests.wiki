@@ -55,7 +55,7 @@ Here is how to do it on Windows:
    Protocol Version 4").
 
    ![Locating the properties of the VTM network
-   interface](/uploads/client-setup/VTM-network-and-sharing-center.PNG)
+   interface](/uploads/client-setup/VTM-ethernet-properties.PNG)
 
 5. From here follow the Referee System user manual and set the IP to 192.168.42.105, (subnet is
    255.255.255.0)
@@ -64,14 +64,19 @@ Here is how to do it on Windows:
 
 1. Make sure you are connected to the same Local Area Network as the server.
 2. Launch `RoboMasterClient.exe` with the following settings
-   - Screen resolution: 1920 x 1080 (Things just break otherwise. VTM has issues, custom graphics break...)
+   - Screen resolution: 1920 x 1080 (Things just break otherwise. VTM has issues, custom graphics
+     break...)
    - Graphics quality: HighFPS
    - Monitor: whichever monitor you want to display too. Default should work.
    - Not windowed
 3. Follow referee system user manual from here on how to connect client to robot.
 
+Once you've finished following the Referee System User Manual and connected successfully you should
+be able to send keyboard input to your robot and see the VTM video feed through the client!
+
 #### Troubleshooting
 
 - Grey screen even though client HUD indicates VTM is connected? Give it a minute. Still not
   connected? Many issues are solved by turning VTM receiver and transmitter on and off again.
-- Make sure you have matching robot color and ID for VTM transmitter and receiver.
+- Make sure you have matching robot color and ID selected on the client and on the Referee System
+  Main Control Module.
