@@ -21,6 +21,7 @@
 - [Git Tutorial](Git-Tutorial)
 - [How to Chip Erase the MCB](How-to-Chip-Erase-the-MCB)
 - [RoboMaster Server Setup](RoboMaster-Server-Setup)
+- [RoboMaster Client Setup](RoboMaster-Client-Setup)
 
 **Software Profiling**
 
