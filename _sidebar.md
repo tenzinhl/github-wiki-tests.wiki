@@ -2,7 +2,7 @@
 
 **Architecture Design**
 
-- [Directory Structure](/Architecture-Design/Directory-Structure)
+- [Directory Structure](./Architecture-Design/Directory-Structure)
 - [Build Targets Overview](Architecture-Design/Build-Targets-Overview)
 - [Drivers Architecture](Architecture-Design/Drivers-Architecture)
 - [Command Subsystem Framework](Architecture-Design/Command-Subsystem-Framework)
